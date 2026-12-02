@@ -49,9 +49,7 @@ Project ini adalah aplikasi PHP berbasis OOP dengan struktur modular. Fitur utam
    http://localhost/lab10_php_oop/aplikasi_modular/artikel/index
    ```
 
-![Tampilan awal aplikasi (artikel/index)](screenshots/halaman-awal.png)
-
-> **[HASIL SCREENSHOT]** Tampilan awal aplikasi (artikel/index) - simpan gambar sebagai `screenshots/halaman-awal.png`
+<img width="454" height="343" alt="image" src="https://github.com/user-attachments/assets/88426e61-6150-4f19-b581-6ce629f5ca59" />
 
 ## Konfigurasi Database
 
@@ -97,9 +95,7 @@ RewriteBase /lab10_php_oop/aplikasi_modular/
 
 ## Struktur Folder
 
-![Struktur folder project di VS Code](screenshots/struktur-folder.png)
-
-> **[HASIL SCREENSHOT]** Struktur folder project di VS Code - simpan gambar sebagai `screenshots/struktur-folder.png`
+<img width="359" height="786" alt="image" src="https://github.com/user-attachments/assets/afa0dceb-15eb-4915-915e-36796701f762" />
 
 ```
 lab10_php_oop/
@@ -140,43 +136,35 @@ Route didaftarkan pada whitelist di `index.php`, sehingga hanya halaman yang ter
 
 1. **Class dan object**: buka `http://localhost/lab10_php_oop/mobil.php`. Pastikan warna Mobil pertama berubah dari Biru menjadi Merah, sedangkan Mobil kedua tetap Hijau.
 
-   ![Hasil mobil.php](screenshots/mobil.png)
+<img width="355" height="377" alt="image" src="https://github.com/user-attachments/assets/911acb85-a26a-46e2-b054-f048018d04c5" />
 
-   > **[HASIL SCREENSHOT]** Hasil mobil.php - simpan gambar sebagai `screenshots/mobil.png`
 2. **Koneksi database**: pastikan MySQL aktif, database `latihan_oop` sudah dibuat, lalu uji dengan membuat object `Database` (tidak boleh muncul pesan "Koneksi database gagal.").
 
-   ![Hasil koneksi database berhasil](screenshots/koneksi-database.png)
+<img width="581" height="100" alt="image" src="https://github.com/user-attachments/assets/1909b470-10f4-40e2-a61d-3b300e222e63" />
 
-   > **[HASIL SCREENSHOT]** Hasil koneksi database berhasil - simpan gambar sebagai `screenshots/koneksi-database.png`
 3. **Routing**:
    - Akses `/artikel/index` - daftar artikel tampil.
    - Akses `/artikel/tambah` - form tambah artikel tampil.
    - Akses `/artikel/ubah` - halaman ubah tampil.
    - Akses `/admin/rahasia` - harus muncul halaman 404.
 
-   ![Routing artikel/index](screenshots/routing-index.png)
-   > **[HASIL SCREENSHOT]** artikel/index - `screenshots/routing-index.png`
+<img width="373" height="300" alt="image" src="https://github.com/user-attachments/assets/8c01cb1f-208f-4295-894f-38891b2e1eee" />
 
-   ![Routing artikel/tambah](screenshots/routing-tambah.png)
-   > **[HASIL SCREENSHOT]** artikel/tambah - `screenshots/routing-tambah.png`
 
-   ![Halaman 404](screenshots/routing-404.png)
-   > **[HASIL SCREENSHOT]** admin/rahasia (404) - `screenshots/routing-404.png`
+<img width="378" height="337" alt="image" src="https://github.com/user-attachments/assets/76eb7dd0-f9bb-4861-9dfa-3ee70f5785fa" />
+
+<img width="322" height="289" alt="image" src="https://github.com/user-attachments/assets/03f61f6b-107e-4aa4-bba9-7b84acf4f8de" />
+
+<img width="489" height="215" alt="image" src="https://github.com/user-attachments/assets/17bd1e7d-1e04-40d8-904e-67ae6d36c752" />
+
 4. **CRUD**: tambah artikel, lihat di daftar, ubah, lalu hapus. Uji juga input dengan tanda kutip dan karakter khusus (misalnya `O'Brien "Test"`).
 
-   ![CRUD tambah](screenshots/crud-tambah.png)
-   > **[HASIL SCREENSHOT]** Form tambah artikel - `screenshots/crud-tambah.png`
+ <img width="693" height="613" alt="image" src="https://github.com/user-attachments/assets/3d135953-b130-4084-875b-5b88b20310f8" />
 
-   ![CRUD daftar](screenshots/crud-daftar.png)
-   > **[HASIL SCREENSHOT]** Daftar artikel setelah ditambah - `screenshots/crud-daftar.png`
+<img width="684" height="609" alt="image" src="https://github.com/user-attachments/assets/f9421a66-125e-478f-adc6-4bba8bc053c1" />
 
-   ![CRUD ubah](screenshots/crud-ubah.png)
-   > **[HASIL SCREENSHOT]** Form ubah artikel - `screenshots/crud-ubah.png`
+<img width="686" height="592" alt="image" src="https://github.com/user-attachments/assets/a975c8ff-d358-4d89-8321-fab00407cd55" />
 
-   ![CRUD hapus](screenshots/crud-hapus.png)
-   > **[HASIL SCREENSHOT]** Hasil hapus artikel - `screenshots/crud-hapus.png`
+<img width="1236" height="662" alt="image" src="https://github.com/user-attachments/assets/c05ea577-ada5-41ca-b2c2-2086a220fae7" />
+
 5. **Jika URL tidak terbaca (Not Found dari Apache)**: periksa `mod_rewrite`, `AllowOverride All`, nama file `.htaccess` (bukan `.htaccess.txt`), dan `RewriteBase`. Tes sementara tanpa rewrite: `.../aplikasi_modular/index.php/artikel/tambah`.
-
-## Catatan Screenshot
-
-Semua gambar disimpan di folder `screenshots/` pada root repository (sejajar dengan `README.md`). Setelah gambar ditaruh, hapus baris `> **[HASIL SCREENSHOT]** ...` agar README rapi.
